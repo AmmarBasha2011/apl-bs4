@@ -1,0 +1,20 @@
+{
+  "name": "bs4",
+  "package": "beautifulsoup4",
+  "version": "1.0.0",
+  "title": "مكتبة bs4 — تحليل HTML وXML واستخراج البيانات للغة APL",
+  "description": "تحليل HTML وXML واستخراج البيانات. كلمات عربية للغة APL تلف حزمة bs4.",
+  "entry": "bs4_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "beautifulsoup4"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "bs4"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-bs4"
+}
